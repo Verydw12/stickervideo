@@ -3,12 +3,13 @@ import os, numpy as np
 
 def grade(x):
     """x: array RGB 0..1"""
-    x = np.power(np.clip(x, 0, 1), 0.93)                      # sedikit lebih terang
+    x = np.power(np.clip(x, 0, 1), 0.97)                      # sedikit lebih terang
     x = x + 0.16 * (x - 0.5) * x * (1 - x) * 4                # kontras lembut
     luma = (x * [0.2126, 0.7152, 0.0722]).sum(-1, keepdims=True)
     x = luma + (x - luma) * 1.07                              # warna sedikit lebih hidup
     mid = 4 * luma * (1 - luma)
     x = x + mid * np.array([0.016, 0.004, -0.018])            # hangat tipis
+    x = x - 0.05 * np.clip(x - 0.7, 0, None) / 0.3             # putih diredam
     return np.clip(x * 0.985 + 0.012, 0, 1)                   # hitam tidak pekat
 
 if __name__ == '__main__':
