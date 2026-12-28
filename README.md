@@ -1,4 +1,4 @@
-# Stiker Video — versi 3
+# Stiker Video — versi 4
 
 Kumpulan stiker dan item untuk editing video.
 
@@ -33,3 +33,4 @@ File PNG dengan latar tembus, digambar dari `sumber/make.py`.
 | [Bintang & Sparkle](stiker/bintang) | 4 |
 | [Hati](stiker/hati) | 2 |
 | [Kamera](stiker/kamera) | 2 |
+| [Elemen Reel](stiker/elemen-reel) | 11 |
