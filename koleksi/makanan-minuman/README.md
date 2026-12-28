@@ -12,5 +12,10 @@
 <tr>
 <td align="center" width="200"><a href="makanan-minuman-05.jpg"><img src="makanan-minuman-05.jpg" height="140" alt="makanan-minuman-05.jpg"></a><br><sub>makanan-minuman-05.jpg</sub></td>
 <td align="center" width="200"><a href="makanan-minuman-06.jpg"><img src="makanan-minuman-06.jpg" height="140" alt="makanan-minuman-06.jpg"></a><br><sub>makanan-minuman-06.jpg</sub></td>
+<td align="center" width="200"><a href="makanan-minuman-07.jpg"><img src="makanan-minuman-07.jpg" height="140" alt="makanan-minuman-07.jpg"></a><br><sub>makanan-minuman-07.jpg</sub></td>
+<td align="center" width="200"><a href="makanan-minuman-08.jpg"><img src="makanan-minuman-08.jpg" height="140" alt="makanan-minuman-08.jpg"></a><br><sub>makanan-minuman-08.jpg</sub></td>
+</tr>
+<tr>
+<td align="center" width="200"><a href="makanan-minuman-09.jpg"><img src="makanan-minuman-09.jpg" height="140" alt="makanan-minuman-09.jpg"></a><br><sub>makanan-minuman-09.jpg</sub></td>
 </tr>
 </table>

@@ -1,4 +1,4 @@
-# Stiker Video — versi 5
+# Stiker Video — versi 6
 
 Kumpulan stiker dan item untuk editing video.
 
@@ -10,15 +10,20 @@ File JPG, latarnya masih menempel (belum transparan). Hak gambar tetap milik pem
 
 | Kategori | Jumlah |
 |---|---|
-| [Kucing](koleksi/kucing) | 16 |
-| [Bebek & Kelinci](koleksi/bebek-kelinci) | 5 |
-| [Karakter Lucu](koleksi/karakter) | 5 |
-| [Bunga](koleksi/bunga) | 14 |
-| [Kamera & Clapper](koleksi/kamera) | 10 |
-| [Makanan & Minuman](koleksi/makanan-minuman) | 6 |
-| [Tulisan & Catatan](koleksi/tulisan-catatan) | 10 |
-| [Bingkai & Hiasan Tepi](koleksi/bingkai) | 7 |
-| [Pernak-pernik](koleksi/pernak-pernik) | 15 |
+| [Kucing](koleksi/kucing) | 24 |
+| [Bebek & Kelinci](koleksi/bebek-kelinci) | 12 |
+| [Karakter Lucu](koleksi/karakter) | 9 |
+| [Bunga](koleksi/bunga) | 28 |
+| [Pita](koleksi/pita) | 6 |
+| [Bintang & Kilau](koleksi/bintang-kilau) | 9 |
+| [Bingkai & Hiasan Tepi](koleksi/bingkai) | 19 |
+| [Kamera & Clapper](koleksi/kamera) | 11 |
+| [Buku & Belajar](koleksi/buku-belajar) | 10 |
+| [Tulisan & Catatan](koleksi/tulisan-catatan) | 30 |
+| [Makanan & Minuman](koleksi/makanan-minuman) | 9 |
+| [Pernak-pernik](koleksi/pernak-pernik) | 50 |
+
+Gambar yang ada watermark atau merek orang lain dipisah di [_cek-dulu](_cek-dulu).
 
 ## Stiker transparan (buatan sendiri)
 
@@ -38,3 +43,7 @@ File PNG dengan latar tembus, digambar dari `sumber/make.py`.
 ## Efek suara
 
 [28 efek pop, klik, whoosh, dan lainnya](sfx)
+
+## Filter
+
+[Filter tipis "bersih hangat" (.cube)](filter)

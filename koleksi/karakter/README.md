@@ -11,5 +11,11 @@
 </tr>
 <tr>
 <td align="center" width="200"><a href="karakter-05.jpg"><img src="karakter-05.jpg" height="140" alt="karakter-05.jpg"></a><br><sub>karakter-05.jpg</sub></td>
+<td align="center" width="200"><a href="karakter-06.jpg"><img src="karakter-06.jpg" height="140" alt="karakter-06.jpg"></a><br><sub>karakter-06.jpg</sub></td>
+<td align="center" width="200"><a href="karakter-07.jpg"><img src="karakter-07.jpg" height="140" alt="karakter-07.jpg"></a><br><sub>karakter-07.jpg</sub></td>
+<td align="center" width="200"><a href="karakter-08.jpg"><img src="karakter-08.jpg" height="140" alt="karakter-08.jpg"></a><br><sub>karakter-08.jpg</sub></td>
+</tr>
+<tr>
+<td align="center" width="200"><a href="karakter-09.jpg"><img src="karakter-09.jpg" height="140" alt="karakter-09.jpg"></a><br><sub>karakter-09.jpg</sub></td>
 </tr>
 </table>
