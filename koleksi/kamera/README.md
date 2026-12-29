@@ -19,5 +19,6 @@
 <td align="center" width="200"><a href="kamera-09.jpg"><img src="kamera-09.jpg" height="140" alt="kamera-09.jpg"></a><br><sub>kamera-09.jpg</sub></td>
 <td align="center" width="200"><a href="kamera-10.jpg"><img src="kamera-10.jpg" height="140" alt="kamera-10.jpg"></a><br><sub>kamera-10.jpg</sub></td>
 <td align="center" width="200"><a href="kamera-11.jpg"><img src="kamera-11.jpg" height="140" alt="kamera-11.jpg"></a><br><sub>kamera-11.jpg</sub></td>
+<td align="center" width="200"><a href="kamera-12.jpg"><img src="kamera-12.jpg" height="140" alt="kamera-12.jpg"></a><br><sub>kamera-12.jpg</sub></td>
 </tr>
 </table>

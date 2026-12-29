@@ -12,5 +12,6 @@
 <tr>
 <td align="center" width="200"><a href="pita-05.jpg"><img src="pita-05.jpg" height="140" alt="pita-05.jpg"></a><br><sub>pita-05.jpg</sub></td>
 <td align="center" width="200"><a href="pita-06.jpg"><img src="pita-06.jpg" height="140" alt="pita-06.jpg"></a><br><sub>pita-06.jpg</sub></td>
+<td align="center" width="200"><a href="pita-07.jpg"><img src="pita-07.jpg" height="140" alt="pita-07.jpg"></a><br><sub>pita-07.jpg</sub></td>
 </tr>
 </table>

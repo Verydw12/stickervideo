@@ -1,4 +1,4 @@
-# Stiker Video — versi 6
+# Stiker Video
 
 Kumpulan stiker dan item untuk editing video.
 
@@ -10,18 +10,18 @@ File JPG, latarnya masih menempel (belum transparan). Hak gambar tetap milik pem
 
 | Kategori | Jumlah |
 |---|---|
-| [Kucing](koleksi/kucing) | 24 |
-| [Bebek & Kelinci](koleksi/bebek-kelinci) | 12 |
+| [Kucing](koleksi/kucing) | 27 |
+| [Bebek & Kelinci](koleksi/bebek-kelinci) | 18 |
 | [Karakter Lucu](koleksi/karakter) | 9 |
-| [Bunga](koleksi/bunga) | 28 |
-| [Pita](koleksi/pita) | 6 |
-| [Bintang & Kilau](koleksi/bintang-kilau) | 9 |
-| [Bingkai & Hiasan Tepi](koleksi/bingkai) | 19 |
-| [Kamera & Clapper](koleksi/kamera) | 11 |
-| [Buku & Belajar](koleksi/buku-belajar) | 10 |
-| [Tulisan & Catatan](koleksi/tulisan-catatan) | 30 |
-| [Makanan & Minuman](koleksi/makanan-minuman) | 9 |
-| [Pernak-pernik](koleksi/pernak-pernik) | 50 |
+| [Bunga](koleksi/bunga) | 42 |
+| [Pita](koleksi/pita) | 7 |
+| [Bintang & Kilau](koleksi/bintang-kilau) | 15 |
+| [Bingkai & Hiasan Tepi](koleksi/bingkai) | 21 |
+| [Kamera & Clapper](koleksi/kamera) | 12 |
+| [Buku & Belajar](koleksi/buku-belajar) | 11 |
+| [Tulisan & Catatan](koleksi/tulisan-catatan) | 39 |
+| [Makanan & Minuman](koleksi/makanan-minuman) | 13 |
+| [Pernak-pernik](koleksi/pernak-pernik) | 82 |
 
 Gambar yang ada watermark atau merek orang lain dipisah di [_cek-dulu](_cek-dulu).
 
@@ -39,6 +39,7 @@ File PNG dengan latar tembus, digambar dari `sumber/make.py`.
 | [Hati](stiker/hati) | 2 |
 | [Kamera](stiker/kamera) | 2 |
 | [Elemen Reel](stiker/elemen-reel) | 11 |
+| [Bingkai video 9:16](stiker/bingkai) | 1 |
 
 ## Efek suara
 

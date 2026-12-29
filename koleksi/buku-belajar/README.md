@@ -18,5 +18,6 @@
 <tr>
 <td align="center" width="200"><a href="buku-belajar-09.jpg"><img src="buku-belajar-09.jpg" height="140" alt="buku-belajar-09.jpg"></a><br><sub>buku-belajar-09.jpg</sub></td>
 <td align="center" width="200"><a href="buku-belajar-10.gif"><img src="buku-belajar-10.gif" height="140" alt="buku-belajar-10.gif"></a><br><sub>buku-belajar-10.gif</sub></td>
+<td align="center" width="200"><a href="buku-belajar-11.jpg"><img src="buku-belajar-11.jpg" height="140" alt="buku-belajar-11.jpg"></a><br><sub>buku-belajar-11.jpg</sub></td>
 </tr>
 </table>

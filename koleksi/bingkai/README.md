@@ -31,5 +31,9 @@
 <td align="center" width="200"><a href="bingkai-17.jpg"><img src="bingkai-17.jpg" height="140" alt="bingkai-17.jpg"></a><br><sub>bingkai-17.jpg</sub></td>
 <td align="center" width="200"><a href="bingkai-18.jpg"><img src="bingkai-18.jpg" height="140" alt="bingkai-18.jpg"></a><br><sub>bingkai-18.jpg</sub></td>
 <td align="center" width="200"><a href="bingkai-19.jpg"><img src="bingkai-19.jpg" height="140" alt="bingkai-19.jpg"></a><br><sub>bingkai-19.jpg</sub></td>
+<td align="center" width="200"><a href="bingkai-20.jpg"><img src="bingkai-20.jpg" height="140" alt="bingkai-20.jpg"></a><br><sub>bingkai-20.jpg</sub></td>
+</tr>
+<tr>
+<td align="center" width="200"><a href="bingkai-21.jpg"><img src="bingkai-21.jpg" height="140" alt="bingkai-21.jpg"></a><br><sub>bingkai-21.jpg</sub></td>
 </tr>
 </table>
