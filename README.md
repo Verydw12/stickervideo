@@ -4,6 +4,10 @@ Kumpulan stiker dan item untuk editing video.
 
 **Cara pakai:** buka kategori → klik gambar → **Download raw file** → masukkan sebagai *overlay* di aplikasi edit.
 
+## Plugin editing
+
+[Plugin stickervideo-editor](plugin): skill reel kolase, video orbit OOTD, dan [catatan gaya referensi](plugin/skills/video-orbit-ootd/references/gaya-referensi.md).
+
 ## Koleksi
 
 File JPG, latarnya masih menempel (belum transparan). Hak gambar tetap milik pembuat aslinya; cek izin sebelum dipakai, terutama untuk konten komersial.

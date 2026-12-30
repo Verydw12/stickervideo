@@ -1,0 +1,7 @@
+{
+  "name": "stickervideo",
+  "owner": { "name": "Verydw12" },
+  "plugins": [
+    { "name": "stickervideo-editor", "source": "./plugin", "description": "Reel kolase dan video OOTD orbit untuk affiliate." }
+  ]
+}
