@@ -8,6 +8,10 @@ Kumpulan stiker dan item untuk editing video.
 
 [Plugin stickervideo-editor](plugin): skill reel kolase, video orbit OOTD, dan [catatan gaya referensi](plugin/skills/video-orbit-ootd/references/gaya-referensi.md).
 
+## Stiker transparan
+
+Versi tanpa latar dari gambar di `koleksi/` ada di [stiker/transparan](stiker/transparan) (PNG, dibagi per kategori). Gambar aslinya tetap ada, dan haknya tetap milik pembuat masing-masing. GIF di `koleksi/` sudah transparan.
+
 ## Koleksi
 
 File JPG, latarnya masih menempel (belum transparan). Hak gambar tetap milik pembuat aslinya; cek izin sebelum dipakai, terutama untuk konten komersial.
